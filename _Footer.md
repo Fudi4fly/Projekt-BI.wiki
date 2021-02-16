@@ -1,1 +1,0 @@
-![Plan](https://wseii-my.sharepoint.com/:i:/g/personal/piotr_fudala_microsoft_wsei_edu_pl/EV-mKmxwsURIs8FBlyksy8MBjkJINyxGdeZEDAJhdoer3g?e=aZBNu8)
