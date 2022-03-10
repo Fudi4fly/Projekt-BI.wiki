@@ -1,1 +1,3 @@
-![](https://github.com/Fudi4fly/Projekt-BI/blob/main/Diagram%C5%81adowaniaDanych.jpg)
+# Na diagramie poniżej przedstawiono proces ściągania i ładowania danych pogodowych  
+  
+![](https://github.com/Fudi4fly/Projekt-BI/blob/main/DiagramPobieraniaDanychPogodowych.jpg)
